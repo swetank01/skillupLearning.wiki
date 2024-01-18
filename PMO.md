@@ -15,3 +15,5 @@ Welcome to the PMO / Scrum Master,
 
 ## VIDEO LINK:
 chatgpt: https://www.youtube.com/watch?v=LY0DsQr3YSg
+github projects: https://www.youtube.com/watch?v=D80u__nYYWw
+https://www.youtube.com/watch?v=0Cab2islg0A
